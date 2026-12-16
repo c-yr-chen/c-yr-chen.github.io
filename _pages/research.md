@@ -92,7 +92,7 @@ For the most recent slides on this, see [here](../files/talks/branes_slides.pdf)
 
 Maxwell theory in vacuum has a curious symmetry known as electric-magnetic (EM) duality.
 Exchanging the electric and magnetic field exchanges the equation of motion and the Bianchi identity &mdash; this can be shown to be an off-shell symmetry, associated with a non-zero conserved charge.
-This is, in fact, also feature of a whole range of other theories, such as p-form electrodynamics, linearised gravity, and higher-spin gauge fields. 
+This is, in fact, also a feature of a whole range of other theories, such as p-form electrodynamics, linearised gravity, and higher-spin gauge fields. 
 The reason for this is that they belong to a broader family of so-called singleton theories.
 
 Singleton theories form a two-parameter family of theories labelled by their spin $s$ and the dimension $D=2p$ of the spacetime they live on. 
@@ -113,13 +113,14 @@ Using a covariant boundary reduction procedure, we also provide a covariant comp
 In [follow-up work](https://inspirehep.net/literature/3144764) with K. Mkrtchyan and E. Joung, we generalised this to the case of massless spin-2 in $4d$.
 By realising the hidden conformal symmetry geometrically using an auxiliary bulk $\text{AdS}_{5}$ spacetime, we were able to realise the massless spin-2 field as edge modes of a $5d$ topological field theory. 
 The covariant boundary reduction procedure then leads to a covariant action with manifest duality for $4d$ linearised gravity, which was previously thought not to be possible. 
+In [subsequent work](https://inspirehep.net/literature/3222473), we extend this construction to biform singletons, the spin-2 members of the family, in any even dimension $D=2p$.
 In upcoming work, we will generalise this to arbitrary dimensions and arbitary spin.
 
 I've had the chance to give talks about this on the following occasions:
 - HEP Seminar, National Yang Ming Chiao Tung University, Sep 2025
 - String Theory Seminar, National Taiwan University, Apr 2025
 
-For the most recent slides on this, see [here](../files/talks/democracy_slides.pdf).
+For the most recent slides on this, see [here](../files/talks/democracy_slides.pdf) and [here](../files/talks/gravity_slides.pdf).
 
 ### 2d toy models
 
@@ -140,14 +141,16 @@ It is therefore surprising that massive scalar fields in $\text{(A)dS}_{2}$ coul
 
 We explore the consequences of this to describe their quantisation and subsets of their linear and non-linear symmetries.
 In particular, we point out that the theories admit mode expansions reminiscent of standard $2d$ conformal field theories in complex coordinates, with which we are able to construct all operators implementing linear symmetries, including global conformal transformations and Virasoro symmetry. 
-We further leverage holomorphicity of the currents to show that the full set of symmetries of theories with $k>0$ is captured by a chiral algebra contained in the one of the massless theory. 
+We further leverage holomorphicity of the currents to show that the full set of symmetries of theories with $k>0$ is captured by a chiral algebra contained in that of the massless theory. 
 This allows us to identify integrable deformations for $k \leq 2$. 
 We finally point out that a lack of integrable deformations for $k>2$ is a consequence of a known conjecture. 
 
-These features are strikingly reminiscent of the massless scalar field in flat space and suggest that these theories may provide unexpected generalisations thereof in the context of $2d$ conformal field theory and string theory. 
-They may also be of interest beyond high-energy theory, given the central role such structures play in condensed matter systems such as the quantum Hall liquid.
+In [follow-up work](https://inspirehep.net/literature/3225638) with K. Hinterbichler, S. Saha, and T. Yan, we further elucidate the origin of the conformal symmetry of the discrete series scalar theories in terms of locally acting symmetries of the (generalised) chiral halves.
+Interestingly, this led us to discover a flat-space remnant of the discrete series. 
 
- I've had the chance to give talks about this on the following occasions:
-- Gravity2026, Institute of Basic Sciences Daejeon, Apr 2026
+Furthermore, In [work](https://inspirehep.net/literature/3220057) with L. W. Lindwasser, we explore properties of analogous massive fermions.
+
+I've had the chance to give talks about this on the following occasions:
+- Gravity2026, Institute of Basic Science, Daejeon, Apr 2026
 
 For the most recent slides on this, see [here](../files/talks/holomorphicity_slides.pdf).
