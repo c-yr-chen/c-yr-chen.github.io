@@ -98,7 +98,7 @@ The reason for this is that they belong to a broader family of so-called singlet
 Singleton theories form a two-parameter family of theories labelled by their spin $s$ and the dimension $D=2p$ of the spacetime they live on. 
 In particular, they are characterised by gauge-invariant field strengths (or curvatures) which obey first-order (twisted) self-duality relations and transform in representations corresponding to rectangular Young diagrams with height $p$ and width $s$. 
 When $p$ is odd, the Lorentzian Hodge dual squares to $+1$, permitting real self- or anti-self-duality conditions, so singletons describe chiral degrees of freedom. 
-When $p$ is even, the Lorentzian Hodge dual squares to $–1$, and duality is instead expressed as a twisted self-duality relation between two copies of the field strength &mdash; in 4d, this encodes EM duality. 
+When $p$ is even, the Lorentzian Hodge dual squares to $-1$, and duality is instead expressed as a twisted self-duality relation between two copies of the field strength &mdash; in 4d, this encodes EM duality. 
 From this perspective, the singleton family unifies four-dimensional massless spin-$s$ (Fronsdal) gauge fields ($p=2$), self-dual differential forms ($s=1$), the six-dimensional exotic graviton ($s=2$, $p=3$), and more general mixed-symmetry fields.
 
 These theories have in common that their action descriptions typically come at the expense of manifest covariance.
@@ -114,9 +114,10 @@ In [follow-up work](https://inspirehep.net/literature/3144764) with K. Mkrtchyan
 By realising the hidden conformal symmetry geometrically using an auxiliary bulk $\text{AdS}_{5}$ spacetime, we were able to realise the massless spin-2 field as edge modes of a $5d$ topological field theory. 
 The covariant boundary reduction procedure then leads to a covariant action with manifest duality for $4d$ linearised gravity, which was previously thought not to be possible. 
 In [subsequent work](https://inspirehep.net/literature/3222473), we extend this construction to biform singletons, the spin-2 members of the family, in any even dimension $D=2p$.
-In upcoming work, we will generalise this to arbitrary dimensions and arbitary spin.
+In upcoming work, we will generalise this to arbitrary spin.
 
 I've had the chance to give talks about this on the following occasions:
+- JGRG 35, Nihon University, Dec 2026
 - HEP Seminar, National Yang Ming Chiao Tung University, Sep 2025
 - String Theory Seminar, National Taiwan University, Apr 2025
 
@@ -148,7 +149,7 @@ We finally point out that a lack of integrable deformations for $k>2$ is a conse
 In [follow-up work](https://inspirehep.net/literature/3225638) with K. Hinterbichler, S. Saha, and T. Yan, we further elucidate the origin of the conformal symmetry of the discrete series scalar theories in terms of locally acting symmetries of the (generalised) chiral halves.
 Interestingly, this led us to discover a flat-space remnant of the discrete series. 
 
-Furthermore, In [work](https://inspirehep.net/literature/3220057) with L. W. Lindwasser, we explore properties of analogous massive fermions.
+Furthermore, in [work](https://inspirehep.net/literature/3220057) with L. W. Lindwasser, we explore properties of analogous massive fermions.
 
 I've had the chance to give talks about this on the following occasions:
 - Gravity2026, Institute of Basic Science, Daejeon, Apr 2026
